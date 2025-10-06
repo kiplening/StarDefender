@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter Catcher</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>🌟 Letter Catcher 🌟</h1>
+            <div class="score-board">
+                <span class="score-item">⭐ Score: <span id="score">0</span></span>
+                <span class="score-item">🎯 Level: <span id="level">1 - Beginner</span></span>
+            </div>
+        </header>
+
+        <div class="game-area" id="gameArea">
+            <canvas id="gameCanvas" width="800" height="600"></canvas>
+        </div>
+
+        <div class="controls">
+            <button id="startBtn" class="btn btn-primary">▶️ Start Game</button>
+            <button id="resetBtn" class="btn btn-reset">🔄 New Game</button>
+        </div>
+
+        <div class="instructions">
+            <h3>🎮 How to Play</h3>
+            <p>👀 Watch the letters fall from the sky</p>
+            <p>⌨️ Press the letter on your keyboard</p>
+            <p>🎉 Catch them before they reach the bottom!</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
